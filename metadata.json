@@ -1,0 +1,6 @@
+{
+  "name": "YOUR BRAND – Modern Industrial Fashion & Custom Apparel",
+  "description": "Perusahaan produksi pakaian, konveksi, custom apparel, seragam perusahaan, dan toko fashion streetwear modern berkualitas premium.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
